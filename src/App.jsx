@@ -9,7 +9,7 @@ import SignUp from "./components/SignUp";
 import Login from "./components/Login";
 import OtpVerification from "./components/OTPVerification";
 import ForgetPassword from "./components/ForgetPassword";
-import MyMemo from "./components/Mymemo";
+import MyMemo from "./components/MyMemo";
 import MyActions from "./components/MyActions";
 import Forwarded from "./components/Forwarded";
 import UserProfile from "./components/UserProfile";
